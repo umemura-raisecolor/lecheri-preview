@@ -5,8 +5,8 @@
 .note{font:12px/28px sans-serif;text-align:center;color:#6b5a4e}
 .fv{position:relative;height:100vh;min-height:560px;overflow:hidden}
 .ph img{position:absolute;top:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}.ph img.on{opacity:1}
-.ph .a{left:0}.ph .b,.ph .c{left:25%;width:75%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%)}
-.ph .b{object-position:60% 65%}.ph .c{object-position:70% 55%}
+.ph .a,.ph .b{left:0}.ph .c{left:25%;width:75%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%)}
+.ph .c{object-position:70% 55%}
 .wash{position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,247,241,.9) 0,rgba(250,247,241,.82) 30%,rgba(250,247,241,0) 46%);transition:opacity 1.2s}.s0 .wash{opacity:0}
 header{z-index:2;position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(250,247,241,.62);border-bottom:1px solid #cdbb9c}
 header img{width:clamp(130px,13vw,190px);display:block}header small{display:block;font-size:11px;color:#8a7468;margin:2px 0 0 36px}
@@ -20,15 +20,15 @@ h1{font-weight:400;font-size:clamp(22px,2.6vw,44px);line-height:1.75;margin:20px
 header{height:6.33vw;padding:0 5.2vw;transition:background-color 1.2s}.s0 header{background:transparent}
 header img{width:12.7vw}header small{font-size:.6vw;margin:0 0 0 3.5vw}
 nav{font-size:.99vw;gap:2.1vw}nav span.r{padding:.62vw 1.3vw}
-.tx{left:5.2vw;top:19.9vw;transform:none}.en{font-size:1.06vw;line-height:1.2}
-h1{font-size:2.4vw;line-height:1.48;margin-top:1.55vw}
-.ln{width:14.5vw;margin:1.2vw 0 1.25vw;font-size:.8vw}.p{font-size:1.04vw;line-height:1.95}
-.btn{margin-top:2.7vw;font-size:.95vw;padding:0;width:11.7vw;height:3.2vw;line-height:3.2vw;text-align:center}}
+.tx{left:5.05vw;top:18.8vw;transform:none}.en{font-size:1.06vw;line-height:1.2}
+h1{font-size:2.6vw;line-height:1.8;margin-top:1.6vw}
+.ln{width:17.2vw;margin:1.6vw 0 1.6vw;font-size:.8vw}.p{font-size:1.04vw;line-height:2}
+.btn{margin-top:2.2vw;font-size:.95vw;padding:0;width:12.4vw;height:3.3vw;line-height:3.3vw;text-align:center}}
 @media(max-width:800px){.fv{height:auto;min-height:0;display:flex;flex-direction:column}header{order:-1;position:static;padding:12px 16px}nav span{display:none}nav span.r{display:block}
 .ph{position:relative;aspect-ratio:4/3}.ph .b,.ph .c{left:0;width:100%;-webkit-mask-image:none;mask-image:none}.ph .a{object-position:42% 50%}.wash{display:none}.tx{position:static;transform:none;padding:32px 24px 48px}h1{font-size:5.6vw}.p{font-size:13.5px}.p br{display:none}}</style></head><body>
 
-<div class="fv s0"><div class="ph"><picture><source media="(max-width:800px)" srcset="img/fv2_a_sp.jpg"><img class="a on" src="img/fv2_a.jpg?v=2" alt="施術の様子"></picture><img class="b" src="img/fv2_b.jpg" alt="施術を行うお部屋"><img class="c" src="img/fv2_c.jpg" alt="タオルを整える手元"></div><div class="wash"></div>
+<div class="fv s0"><div class="ph"><picture><source media="(max-width:800px)" srcset="img/fv2_a_sp.jpg"><img class="a on" src="img/fv2_a.jpg?v=2" alt="施術の様子"></picture><picture><source media="(max-width:800px)" srcset="img/fv2_b_sp.jpg"><img class="b" src="img/fv2_b.jpg?v=2" alt="施術を行うお部屋"></picture><img class="c" src="img/fv2_c.jpg" alt="タオルを整える手元"></div><div class="wash"></div>
 <header><div><img src="img/fv2_logo.png" alt="le chéri"><small>エステサロン ル・シェリ</small></div><nav><span>サロンについて</span><span>施術と料金</span><span>お問い合わせ</span><span>アクセス</span><span class="r">ご予約</span></nav></header>
 <div class="tx"><p class="en">BEAUTY EDITORIAL / <span style="white-space:nowrap">ESTHETIC SALON</span></p><h1><span>大切にされる心地よさと、</span><span>鏡を見てうれしくなる喜びを。</span></h1><div class="ln">✦</div>
 <p class="p">ここで過ごすひとときは、あなたのための時間です。<br>心に寄り添う美容で、美しくなる楽しさをご一緒に。</p><span class="btn">メニューを見る　→</span></div></div>
-<script>const s=document.querySelectorAll('.ph img');let n=0;Promise.all([...s].map(i=>i.decode().catch(()=>{}))).then(()=>setInterval(()=>{s[n].classList.remove('on');n=(n+1)%s.length;s[n].classList.add('on');document.querySelector('.fv').classList.toggle('s0',n===0)},3000))</script></body></html>
+<script>const s=document.querySelectorAll('.ph img');let n=0;Promise.all([...s].map(i=>i.decode().catch(()=>{}))).then(()=>setInterval(()=>{s[n].classList.remove('on');n=(n+1)%s.length;s[n].classList.add('on');document.querySelector('.fv').classList.toggle('s0',n<2)},3000))</script></body></html>
