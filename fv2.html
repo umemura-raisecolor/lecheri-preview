@@ -1,0 +1,9 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>ファーストビュー 2案目｜le chéri</title>
+<style>html,body{margin:0;background:#faf7f1}p{margin:0;font:12px/28px sans-serif;text-align:center;color:#6b5a4e}
+.fv{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
+.fv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}.fv img.on{opacity:1}
+@media(min-aspect-ratio:16/9){.fv{width:calc((100vh - 28px)*16/9);margin:0 auto}}</style></head><body>
+<p>確認用の仮ページです。内容は変わります。</p>
+<div class="fv"><img class="on" src="img/fv2_1.jpg" alt="RDNAクリームのご紹介"><img src="img/fv2_2.jpg" alt="取り扱い化粧品"><img src="img/fv2_3.jpg" alt="大切にされる心地よさと、鏡を見てうれしくなる喜びを。"></div>
+<script>const s=document.querySelectorAll('.fv img');let n=0;Promise.all([...s].map(i=>i.decode().catch(()=>{}))).then(()=>setInterval(()=>{s[n].classList.remove('on');n=(n+1)%s.length;s[n].classList.add('on')},3000))</script></body></html>
