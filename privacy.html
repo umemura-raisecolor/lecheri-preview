@@ -106,8 +106,9 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 .ft .in p{max-width:none;margin-left:0;margin-right:0;text-align:left;color:inherit}.ft .in p.cp{color:#cbbdb3}
 .ft .in{box-sizing:border-box}
 .ft .big{display:inline-flex;align-items:center;gap:28px;font-family:"Cormorant Garamond",serif;font-size:clamp(52px,8vw,104px);line-height:1.1;font-weight:500}
-.ft .big svg{width:.8em;height:.5em;fill:none;stroke:currentColor;stroke-width:1.6;transition:transform .4s}
-.ft .big:hover svg{transform:translateX(10px)}
+.ft .big svg{width:.8em;height:.5em;fill:none;stroke:currentColor;stroke-width:1.6}
+.ft .big:hover svg{animation:ftarrow 1s ease-in-out}
+@keyframes ftarrow{0%{transform:translateX(0);opacity:1}45%{transform:translateX(.5em);opacity:0}55%{transform:translateX(-.5em);opacity:0}100%{transform:translateX(0);opacity:1}}
 .ft .lead{margin:22px 0 0;font-size:16px;letter-spacing:.1em;line-height:2}
 .ft address{margin:56px 0 0;font-style:normal;font-size:15px;line-height:2.3;letter-spacing:.08em;color:#e4dad3}
 .ft address a{border-bottom:1px solid currentColor}
