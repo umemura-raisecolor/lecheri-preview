@@ -390,9 +390,9 @@ body{overflow-x:clip}
 .fly{color:#fbf5ec;margin:96px calc(50% - 50vw) 0;padding:144px 32px;overflow:hidden;clip-path:polygon(0 56px,100% 0,100% calc(100% - 56px),0 100%);
 background:linear-gradient(118deg,transparent 8%,rgba(255,232,200,.09) 14%,transparent 21%,rgba(255,232,200,.06) 27%,transparent 34%),radial-gradient(ellipse at 12% 18%,rgba(190,150,110,.30),transparent 46%),linear-gradient(135deg,#4b3425,#2f1f16 55%,#3a281c);font-family:'Shippori Mincho',serif}
 .fly-in{max-width:1080px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center}
-.fly-img{position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5)}
+.fly-img{position:relative;overflow:hidden;box-shadow:0 30px 70px rgba(0,0,0,.5);padding:14px;background:#eef0f3}
 .fly-img img{display:block;width:100%}
-.fly-img::before{content:"";position:absolute;inset:12px;border:1px solid #bda576;z-index:1;pointer-events:none}
+.fly-img::before{content:"";position:absolute;inset:7px;border:1px solid #bda576;z-index:1;pointer-events:none}
 .fly-img::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.55),transparent);animation:flyShine 6s ease-in-out infinite}
 @keyframes flyShine{0%,55%{left:-60%}85%,100%{left:140%}}
 .fly-tx .fly-lb{color:#c9ab80;font-size:13px;letter-spacing:.12em;margin-bottom:22px}
