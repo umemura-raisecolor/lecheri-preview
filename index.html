@@ -39,6 +39,13 @@ nav{display:none}
 .sec p{font-size:17px;line-height:2.6;letter-spacing:.08em}
 .tint{background:#eef6f5;clip-path:polygon(0 70px,100% 0,100% 100%,0 100%);padding-top:170px}
 .wide{display:block;width:100%;max-width:1100px;margin:0 auto 40px}
+.svc{background:#faf8f4}.svc .lead2{font-size:17px}.sp{display:none}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;max-width:1080px;margin:56px auto 0}
+.cards img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.cards h3{font-weight:500;font-size:17px;letter-spacing:.06em;margin:22px 0 10px}
+.svc .cards p{font-family:"Hiragino Kaku Gothic ProN",Meiryo,sans-serif;font-size:13px;line-height:2;letter-spacing:.04em}
+.more{display:inline-block;margin-top:56px;font-size:16px;letter-spacing:.12em;text-decoration:underline;text-underline-offset:8px}
+@media(max-width:900px){.cards{grid-template-columns:1fr;max-width:420px;gap:48px}.sp{display:inline}.svc .lead2{font-size:15px}}
 .btn{display:inline-block;margin-top:40px;background:#6a422c;color:#fff;padding:16px 44px;border-radius:3px;letter-spacing:.1em;text-decoration:none;font-size:15px}
 a{color:inherit;text-decoration:none}
 .head{display:flex;justify-content:space-between;align-items:center;padding:30px 48px}.head img{width:220px}
@@ -67,7 +74,12 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 <aside class="rail"><nav><span><a href="#about">サロンについて</a></span><span><a href="menu.html">施術と料金</a></span><span><a href="menu.html#items">化粧品</a></span></nav>
 <div class="acts"><a href="access.html"><svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7zm0 9.5a2.5 2.5 0 1 1 0-5 2.5 2.5 0 0 1 0 5z"/></svg>マップ</a><a href="access.html#reserve"><svg viewBox="0 0 24 24"><path d="M19 4h-1V2h-2v2H8V2H6v2H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 16H5V9h14v11zM7 11h5v5H7z"/></svg>ご予約</a></div></aside>
 </div><section class="sec rv" id="about"><h2>大切にしたい、あなたの時間</h2><p>心に寄り添った美容と、<br>美しくなる楽しい時間。<br>ル・シェリは「大切にする」という想いを<br>名前にしたサロンです。</p></section>
-<section class="sec tint"><div class="rv"><h2>施術と料金</h2><p>毛穴やハリのお手入れから、<br>頭皮ケア、メイクレッスンまで。</p><a class="btn" href="menu.html">メニューを見る</a></div></section>
+<section class="sec svc"><div class="rv"><h2>施術と料金</h2><p class="lead2">毛穴やハリのお手入れから、<br class="sp">頭皮ケア、メイクレッスンまで。</p></div>
+<div class="cards">
+<div class="rv"><img src="img/m_face.jpg" alt="フェイシャル"><h3>フェイシャル</h3><p>炭酸パック・水光肌ケア・塗る糸リフト<br>お肌のお悩みに合わせたお手入れです。</p></div>
+<div class="rv"><img src="img/m_scalp.jpg" alt="メンズ専用の頭皮マッサージ"><h3>頭皮マッサージと炭酸泉</h3><p>メンズ専用<br>頭皮をゆっくりほぐす時間です。</p></div>
+<div class="rv"><img src="img/m_make.jpg" alt="メイク道具"><h3>フェイシャルとメイクレッスン</h3><p>鏡を見るのが楽しくなるレッスンです。</p></div>
+</div><a class="more" href="menu.html">メニューと料金を見る</a></section>
 <section class="sec rv"><img class="wide" src="img/items.jpg" alt="取り扱い化粧品"><h2>おうちでも、きれいを</h2><p>サロンで使う化粧品をご紹介します。</p><a class="btn" href="menu.html#items">化粧品を見る</a></section><script>
 const s=document.querySelectorAll('.photo img');let i=0;
 setInterval(()=>{s[i].classList.remove('on');i=(i+1)%s.length;s[i].classList.add('on')},3000);
