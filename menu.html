@@ -385,7 +385,7 @@
 <a class="fly-up fly-btn" href="access.html#contact">このクリームについて相談する</a>
 </div></div></section>
 <style>
-body{overflow-x:clip}.fly{background:#4a3022;color:#fbf5ec;margin:96px calc(50% - 50vw) 0;padding:104px 32px;overflow:hidden}@media(min-width:861px){.fly{padding-left:104px;padding-right:104px}}
+body{overflow-x:clip}.fly{background:#4a3022;color:#fbf5ec;margin:96px calc(50% - 50vw) 0;padding:136px 32px;overflow:hidden;clip-path:polygon(0 56px,100% 0,100% calc(100% - 56px),0 100%)}@media(min-width:861px){.fly{padding-left:104px;padding-right:104px}}
 .fly-in{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center}
 .fly-img{position:relative;overflow:hidden;box-shadow:0 0 0 10px rgba(243,227,189,.14),0 30px 70px rgba(0,0,0,.45),0 0 90px rgba(243,227,189,.22)}
 .fly-img img{display:block;width:100%}
@@ -400,7 +400,7 @@ body{overflow-x:clip}.fly{background:#4a3022;color:#fbf5ec;margin:96px calc(50% 
 .js-fly .fly-up{opacity:0;transform:translateY(34px);transition:opacity 1s ease,transform 1s ease}
 .js-fly .fly.on .fly-up{opacity:1;transform:none}
 .js-fly .fly.on .fly-tx>*:nth-child(1){transition-delay:.25s}.js-fly .fly.on .fly-tx>*:nth-child(2){transition-delay:.45s}.js-fly .fly.on .fly-tx>*:nth-child(3){transition-delay:.65s}.js-fly .fly.on .fly-tx>*:nth-child(4){transition-delay:.85s}.js-fly .fly.on .fly-tx>*:nth-child(n+5){transition-delay:1.05s}
-@media(max-width:860px){.fly{padding:72px 24px}.fly-in{grid-template-columns:1fr;gap:44px}.fly h2{font-size:23px}.fly-tx p{font-size:15px}}
+@media(max-width:860px){.fly{padding:88px 24px;clip-path:polygon(0 28px,100% 0,100% calc(100% - 28px),0 100%)}.fly-in{grid-template-columns:1fr;gap:44px}.fly h2{font-size:23px}.fly-tx p{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.fly-img::after{display:none}.js-fly .fly-up{opacity:1;transform:none;transition:none}}
 </style>
 <script>(function(){var f=document.getElementById('rdna');if(!('IntersectionObserver' in window))return;document.documentElement.classList.add('js-fly');new IntersectionObserver(function(e,o){if(e[0].isIntersecting){f.classList.add('on');o.disconnect()}},{threshold:.15}).observe(f)})();</script>
