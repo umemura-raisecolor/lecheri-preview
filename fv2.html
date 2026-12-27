@@ -1,9 +1,26 @@
 <!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><title>ファーストビュー 2案目｜le chéri</title>
-<style>html,body{margin:0;background:#faf7f1}p{margin:0;font:12px/28px sans-serif;text-align:center;color:#6b5a4e}
-.fv{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden}
-.fv img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}.fv img.on{opacity:1}
-@media(min-aspect-ratio:16/9){.fv{width:calc((100vh - 28px)*16/9);margin:0 auto}}</style></head><body>
-<p>確認用の仮ページです。内容は変わります。</p>
-<div class="fv"><img class="on" src="img/fv2_1.jpg" alt="RDNAクリームのご紹介"><img src="img/fv2_2.jpg" alt="取り扱い化粧品"><img src="img/fv2_3.jpg" alt="大切にされる心地よさと、鏡を見てうれしくなる喜びを。"></div>
-<script>const s=document.querySelectorAll('.fv img');let n=0;Promise.all([...s].map(i=>i.decode().catch(()=>{}))).then(()=>setInterval(()=>{s[n].classList.remove('on');n=(n+1)%s.length;s[n].classList.add('on')},3000))</script></body></html>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500&family=Cormorant+Garamond:wght@500&display=swap">
+<style>*{margin:0;padding:0;box-sizing:border-box}body{background:#faf7f1;color:#2f2b28;font-family:"Shippori Mincho",serif}
+.note{font:12px/28px sans-serif;text-align:center;color:#6b5a4e}
+.fv{position:relative;height:calc(100vh - 28px);min-height:560px;overflow:hidden}
+.ph{position:absolute;top:clamp(84px,7.6vw,118px);bottom:0;right:0;left:25%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity 1.2s ease}.ph img.on{opacity:1}
+.ph img:nth-child(1){object-position:42% 50%}.ph img:nth-child(2){object-position:60% 65%}.ph img:nth-child(3){object-position:70% 55%}
+.wash{position:absolute;inset:0;background:linear-gradient(90deg,rgba(250,247,241,.9) 0,rgba(250,247,241,.82) 30%,rgba(250,247,241,0) 46%)}
+header{position:absolute;top:0;left:0;right:0;display:flex;justify-content:space-between;align-items:center;padding:16px 5vw;background:rgba(250,247,241,.86);border-bottom:1px solid #cdbb9c}
+header img{width:clamp(130px,13vw,190px);display:block}header small{display:block;font-size:11px;color:#8a7468;margin:2px 0 0 36px}
+nav{display:flex;gap:2.6vw;align-items:center;font-size:14px}nav span.r{border:1px solid #cdbb9c;border-radius:4px;padding:8px 20px}
+.tx{position:absolute;left:5vw;top:55%;transform:translateY(-50%)}
+.en{font-family:"Cormorant Garamond",serif;font-size:16px;letter-spacing:.06em}
+h1{font-weight:400;font-size:clamp(22px,2.6vw,44px);line-height:1.75;margin:20px 0 0;letter-spacing:.04em}h1 span{display:block;white-space:nowrap}
+.ln{display:flex;align-items:center;width:290px;margin:26px 0;color:#c8b59a;font-size:12px}.ln::before,.ln::after{content:"";flex:1;height:1px;background:#c8b59a;margin-right:8px}.ln::after{margin:0 0 0 8px}
+.p{font-size:15px;line-height:2.2}.btn{display:inline-block;margin-top:32px;border:1px solid #cdbb9c;border-radius:4px;padding:16px 36px;font-size:15px}
+@media(max-width:800px){.fv{height:auto;min-height:0;display:flex;flex-direction:column}header{order:-1;position:static;padding:12px 16px}nav span{display:none}nav span.r{display:block}
+.ph{position:relative;top:0;left:0;aspect-ratio:4/3;-webkit-mask-image:none;mask-image:none}.wash{display:none}.tx{position:static;transform:none;padding:32px 24px 48px}h1{font-size:5.6vw}.p{font-size:13.5px}.p br{display:none}}</style></head><body>
+<p class="note">確認用の仮ページです。内容は変わります。</p>
+<div class="fv"><div class="ph"><img class="on" src="img/fv2_a.jpg" alt="施術の様子"><img src="img/fv2_b.jpg" alt="施術を行うお部屋"><img src="img/fv2_c.jpg" alt="タオルを整える手元"></div><div class="wash"></div>
+<header><div><img src="img/fv2_logo.png" alt="le chéri"><small>エステサロン ル・シェリ</small></div><nav><span>サロンについて</span><span>施術と料金</span><span>お問い合わせ</span><span>アクセス</span><span class="r">ご予約</span></nav></header>
+<div class="tx"><p class="en">BEAUTY EDITORIAL / <span style="white-space:nowrap">ESTHETIC SALON</span></p><h1><span>大切にされる心地よさと、</span><span>鏡を見てうれしくなる喜びを。</span></h1><div class="ln">✦</div>
+<p class="p">ここで過ごすひとときは、あなたのための時間です。<br>心に寄り添う美容で、美しくなる楽しさをご一緒に。</p><span class="btn">メニューを見る　→</span></div></div>
+<script>const s=document.querySelectorAll('.ph img');let n=0;Promise.all([...s].map(i=>i.decode().catch(()=>{}))).then(()=>setInterval(()=>{s[n].classList.remove('on');n=(n+1)%s.length;s[n].classList.add('on')},3000))</script></body></html>
