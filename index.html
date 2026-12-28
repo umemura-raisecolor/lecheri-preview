@@ -394,7 +394,7 @@ $('h2,.svc .catch,.ac-ttl').forEach(function(h){
   h.classList.add('an-t');io.observe(h)});
 /* photos: open from the side, then drift while scrolling */
 var par=[];
-$('.svc figure,.abx-photo,.ow-ph,main figure').forEach(function(b,k){
+$('.svc figure,.abx-photo,.ow-ph,main figure,.eq-ph').forEach(function(b,k){
   var i=b.querySelector('img');if(!i||b.closest(out))return;
   if(b.querySelectorAll('img').length>1)return;
   b.classList.remove('rv');b.classList.add('an-box');
