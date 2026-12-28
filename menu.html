@@ -593,8 +593,18 @@ body{background:#fff!important}.rail{background:#fff!important}.bnf i{background
 @media(min-width:641px){.pr-new{width:240px}.pr-old{width:112px}#menuList .menu-index+div p{letter-spacing:.04em}main{max-width:1000px!important}}
 .pr-new b{font-size:50px;font-weight:600;color:#8a6d2f;transition:color .3s}.pr-new em{font-style:normal;font-size:16px;color:#8a6d2f;font-family:'Shippori Mincho',serif}
 #menuList .menu-item:hover,#menuList .menu-item:active{background:#fbf5e8}
-#menuList .menu-item:hover .menu-index,#menuList .menu-item:active .menu-index{background:#b8955a;color:#fff!important}
-#menuList .menu-item:hover h2,#menuList .menu-item:active h2,#menuList .menu-item:hover .pr-new b,#menuList .menu-item:active .pr-new b{color:#9a5b32}
+.pr-old s{text-decoration:none;position:relative;display:inline-block}
+.pr-old s::after{content:"";position:absolute;left:-2px;right:-2px;top:52%;height:2px;background:#77706b;transform-origin:left center}
+#menuList.pr-anim .pr-old s::after{transform:scaleX(0);transition:transform .6s ease}
+#menuList.pr-anim .pr-new,#menuList.pr-anim .menu-arrow{opacity:0!important;transform:translateX(-14px);transition:opacity .5s ease,transform .5s ease}
+#menuList.pr-anim .menu-item.on .pr-old s::after{transform:scaleX(1)}
+#menuList.pr-anim .menu-item.on .pr-new,#menuList.pr-anim .menu-item.on .menu-arrow{opacity:1!important;transform:none;transition-delay:.6s}
+@media print{#menuList.pr-anim .pr-new,#menuList.pr-anim .menu-arrow{opacity:1!important;transform:none}#menuList.pr-anim .pr-old s::after{transform:scaleX(1)}}
 @media(max-width:640px){#menuList .menu-item{padding:28px 0!important}#menuList .menu-index{width:40px!important;height:40px;font-size:28px!important}#menuList .menu-index+div h2{font-size:21px!important}#menuList .menu-index+div p{font-size:16px!important}.pr-old s{font-size:23px}.pr-new b{font-size:37px}.bnf .m{font-size:20px!important}.bnf .l,.bnf .l span,.bnf .e{font-size:15px!important}}
-</style><script type="text/javascript">document.addEventListener('touchstart',function(){},{passive:true})</script><style>.fly,.tint{clip-path:none!important}.tint{padding-top:100px!important}</style><style>@media(max-width:640px){main{padding-bottom:0!important}#faq{padding-top:56px!important;padding-bottom:32px!important}#booking{padding-top:40px!important}}</style></body>
+</style><script type="text/javascript">document.addEventListener('touchstart',function(){},{passive:true});
+(function(){var l=document.getElementById('menuList');if(!l)return;var it=l.querySelectorAll('.menu-item');var hv=window.matchMedia('(hover: hover)').matches;
+if(!hv&&!('IntersectionObserver' in window))return;l.classList.add('pr-anim');
+function on(e){e.classList.add('on')}
+if(hv){it.forEach(function(e){e.addEventListener('mouseenter',function(){on(e)});e.addEventListener('click',function(){on(e)})})}
+else{var o=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){o.unobserve(x.target);setTimeout(function(){on(x.target)},250)}})},{threshold:.7,rootMargin:'0px 0px -12% 0px'});it.forEach(function(e){o.observe(e)})}})();</script><style>.fly,.tint{clip-path:none!important}.tint{padding-top:100px!important}</style><style>@media(max-width:640px){main{padding-bottom:0!important}#faq{padding-top:56px!important;padding-bottom:32px!important}#booking{padding-top:40px!important}}</style></body>
 </html>
