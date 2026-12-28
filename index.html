@@ -365,14 +365,15 @@ addEventListener('resize',dots);dots();})();
 .an-t .an-c{display:inline!important;margin:0!important;padding:0!important;font-size:inherit!important;letter-spacing:inherit!important;opacity:0;filter:blur(6px);transition:opacity .7s ease,filter .7s ease;transition-delay:calc(var(--i)*55ms)}
 .an-t.an-on .an-c{opacity:1;filter:none}
 .an-box{overflow:hidden}
-.an-img{clip-path:inset(0 100% 0 0);scale:1.3;transition:clip-path 1.3s cubic-bezier(.7,0,.2,1),scale 2.4s cubic-bezier(.2,.6,.2,1)}
-.an-r .an-img{clip-path:inset(0 0 0 100%)}
-.an-box.an-on .an-img{clip-path:inset(0 0 0 0);scale:1.08}
+@property --an-rad{syntax:'<percentage>';inherits:false;initial-value:0%}
+.an-img{--an-rad:0%;-webkit-mask-image:radial-gradient(circle farthest-corner at 50% 50%,#000 calc(var(--an-rad) - 16%),transparent var(--an-rad));mask-image:radial-gradient(circle farthest-corner at 50% 50%,#000 calc(var(--an-rad) - 16%),transparent var(--an-rad));scale:1.18;filter:blur(12px)}
+.an-box.an-on .an-img{animation:an-drop 2.6s cubic-bezier(.45,.05,.3,1) .15s both}
+@keyframes an-drop{0%{--an-rad:0%;scale:1.18;filter:blur(12px)}22%{--an-rad:34%}34%{--an-rad:29%}100%{--an-rad:130%;scale:1.08;filter:blur(0)}}
 .an-gh{clip-path:inset(-20% 100% -30% 0);translate:-40px 0;transition:clip-path 1.8s ease .2s,translate 1.8s ease .2s}
 .an-wrap.an-on .an-gh{clip-path:inset(-20% -10% -30% 0);translate:0 0}
 .an-up{opacity:0;translate:0 46px;transition:opacity .9s ease,translate 1s cubic-bezier(.2,.7,.2,1);transition-delay:calc(var(--i,0)*140ms)}
 .an-up.an-on{opacity:1;translate:0 0}
-@media print{.an-t .an-c,.an-up{opacity:1!important;filter:none!important;translate:0 0!important}.an-img,.an-gh{clip-path:none!important}</style>
+@media print{.an-t .an-c,.an-up{opacity:1!important;filter:none!important;translate:0 0!important}.an-img{-webkit-mask-image:none!important;mask-image:none!important;filter:none!important}.an-gh{clip-path:none!important}</style>
 <script>
 (function(){
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
