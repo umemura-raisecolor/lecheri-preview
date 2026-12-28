@@ -257,7 +257,7 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');o.unobserve(e.target)}})},{threshold:.2});
 b.querySelectorAll('.sp-a').forEach(function(x){o.observe(x)});})();
 </script>
-<div class="sc"><div class="sc-win"><div class="sc-row"><figure class="sc-it"><div class="sc-ph"><img src="img/s_hand.jpg" alt="ハンドマッサージ" style="object-position:50% 50%"></div><figcaption>ハンドマッサージ<span class="sc-d">はじめに手でやさしく、お肌をやわらかくほぐします。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/s_device.jpg" alt="美容機器" style="object-position:50% 50%"></div><figcaption>針を使わない美容液導入マシン<span class="sc-d">高濃度の美容液を、角質層の奥まで届けます。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/c_treat.jpg" alt="実際の施術の様子" style="object-position:50% 68%"></div><figcaption>ほぐしてから、やさしく導入<span class="sc-d">当サロンの美容機器を使って、美容液を導入しているところです。</span></figcaption></figure></div></div><div class="sc-nav"></div></div>
+<div class="sc"><div class="sc-win"><div class="sc-row"><figure class="sc-it"><div class="sc-ph"><img src="img/st_1.jpg" alt="タオルに包まれてくつろぐ女性"></div><figcaption>すべてのメニューにフェイシャル付き<span class="sc-d">4,000円のフェイシャルエステを、どのメニューにもお付けしています。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph sc-nop"><img src="img/logo.png" alt=""></div><figcaption>針を使わない美容液導入<span class="sc-d">高濃度の美容液を、角質層の奥まで届けます。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/st_3.jpg" alt="お顔のハンドマッサージ"></div><figcaption>手と機械のWアプローチ<span class="sc-d">手でやさしくほぐしてから、美容機器で美容液を届けます。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/st_4.jpg" alt="美容液とパックの道具"></div><figcaption>お悩みに合わせて選べる10メニュー<span class="sc-d">毛穴やハリのお手入れから頭皮ケアまで、ご用意しています。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph sc-nop"><img src="img/logo.png" alt=""></div><figcaption>美容室に併設したサロン<span class="sc-d">ヨーコ美容室併設。可児駅から徒歩7分です。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/st_6.jpg" alt="頭皮マッサージを受ける男性"></div><figcaption>男性も通える頭皮ケア<span class="sc-d">メンズ専用の頭皮マッサージと炭酸泉をご用意しています。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/st_7.jpg" alt="手鏡を見て微笑む女性"></div><figcaption>自分に似合うメイクも学べる<span class="sc-d">フェイシャルとメイクレッスンで、ご自分に合うメイクを見つけます。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph sc-nop"><img src="img/logo.png" alt=""></div><figcaption>おうちのお手入れも相談できる<span class="sc-d">お肌に合わせて、CCCの化粧品をご提案します。</span></figcaption></figure></div></div><div class="sc-nav"></div></div>
 <style>
 .str .sc{margin-top:56px;font-family:'Shippori Mincho',serif;color:#4a3224}
 .str .sc .sc-hint{margin:0 0 14px;font-size:14px;color:#8a6c45}
@@ -280,13 +280,13 @@ b.querySelectorAll('.sp-a').forEach(function(x){o.observe(x)});})();
 @media(max-width:640px){.str .sc figure{flex-basis:100%}.str .sc-tx{font-size:15px;padding:18px}}
 </style>
 <script type="text/javascript">
-(function(){var c=document.querySelector('.str .sc');if(!c)return;var row=c.querySelector('.sc-row'),its=[].slice.call(c.querySelectorAll('.sc-it')),nav=c.querySelector('.sc-nav'),i=0,seen=false;
-function last(){return its.length-(matchMedia('(max-width:640px)').matches?1:2)}
-function at(){if(i>last())i=last();row.style.transform='translateX(-'+(its[i].offsetLeft-its[0].offsetLeft)+'px)';[].forEach.call(nav.children,function(d,n){d.className=n===i?'on':''})}
-function dots(){nav.innerHTML='';for(var n=0;n<=last();n++){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label',(n+1)+'枚目');d.onclick=(function(n){return function(){i=n;at()}})(n);nav.appendChild(d)}at()}
-if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].isIntersecting},{threshold:.4}).observe(c);
-setInterval(function(){if(!seen)return;i=i<last()?i+1:0;at()},4000);
-addEventListener('resize',dots);dots();})();
+(function(){var c=document.querySelector('.str .sc');if(!c)return;var row=c.querySelector('.sc-row'),its=[].slice.call(row.children),nav=c.querySelector('.sc-nav'),N=its.length,i=0,seen=false,busy;
+its.slice(0,2).forEach(function(x){var k=x.cloneNode(true);k.setAttribute('aria-hidden','true');row.appendChild(k)});
+function at(anim){row.style.transition=anim?'transform .8s ease':'none';row.style.transform='translateX(-'+(row.children[i].offsetLeft-row.children[0].offsetLeft)+'px)';[].forEach.call(nav.children,function(d,n){d.className=n===i%N?'on':''})}
+for(var n=0;n<N;n++){(function(n){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label',(n+1)+'枚目');d.onclick=function(){i=n;at(true)};nav.appendChild(d)})(n)}
+if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].isIntersecting},{threshold:.3}).observe(c);
+setInterval(function(){if(!seen||document.hidden)return;if(i>=N){i=0;at(false);row.offsetWidth}i++;at(true);clearTimeout(busy);busy=setTimeout(function(){if(i>=N){i=0;at(false)}},900)},4000);
+addEventListener('resize',function(){at(false)});at(false)})();
 </script>
 </div></section>
 <style>.str{background:linear-gradient(135deg,#fff,#fff 55%,#fff);padding:104px 24px;text-align:center;font-family:'Shippori Mincho',serif;color:#2f2621}.str-in{max-width:880px;margin:0 auto}
@@ -423,4 +423,4 @@ addEventListener('scroll',function(){if(!busy){busy=true;requestAnimationFrame(d
 @keyframes all-shine{0%,45%{left:-60%}85%,100%{left:125%}}
 @media(max-width:760px){.svc a.all{font-size:18px;margin-top:72px}}
 @media(prefers-reduced-motion:reduce){.svc a.all::after{animation:none}}
-</style><style>.abx-sheet{display:none}.eq-row,.eq-row.rev{background:#fff!important}.faq .qa{box-shadow:0 6px 24px -10px rgba(90,58,40,.18)}.str .offr .sp-3 li{box-shadow:0 8px 28px -8px rgba(90,58,40,.22)}</style></body></html>
+</style><style>.abx-sheet{display:none}.eq-row,.eq-row.rev{background:#fff!important}.faq .qa{box-shadow:0 6px 24px -10px rgba(90,58,40,.18)}.str .offr .sp-3 li{box-shadow:0 8px 28px -8px rgba(90,58,40,.22)}</style><style>.str .sc .sc-nop{aspect-ratio:4/3;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #c9ac7e;box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 7px #dcc9a6}.str .sc .sc-nop img{width:56%;aspect-ratio:auto;object-fit:contain}.str .sc .sc-nav{flex-wrap:wrap}</style></body></html>
