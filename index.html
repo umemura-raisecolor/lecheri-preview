@@ -257,7 +257,7 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('go');o.unobserve(e.target)}})},{threshold:.2});
 b.querySelectorAll('.sp-a').forEach(function(x){o.observe(x)});})();
 </script>
-<div class="sc"><p class="sc-hint">写真を押すと、説明が出ます</p><div class="sc-win"><div class="sc-row"><figure class="sc-it"><button type="button" aria-expanded="false"><img src="img/s_hand.jpg" alt="ハンドマッサージ" style="object-position:50% 50%"><span class="sc-plus" aria-hidden="true"></span><span class="sc-tx"><span>はじめに手でやさしく、お肌をやわらかくほぐします。</span></span></button><figcaption>ハンドマッサージ<small>※写真はイメージです</small></figcaption></figure><figure class="sc-it"><button type="button" aria-expanded="false"><img src="img/s_device.jpg" alt="美容機器" style="object-position:50% 50%"><span class="sc-plus" aria-hidden="true"></span><span class="sc-tx"><span>高濃度の美容液を角質層の奥まで届ける、針を使わない導入ケアです。</span></span></button><figcaption>針を使わない美容液導入マシン<small>※写真はイメージです</small></figcaption></figure><figure class="sc-it"><button type="button" aria-expanded="false"><img src="img/c_treat.jpg" alt="実際の施術の様子" style="object-position:50% 68%"><span class="sc-plus" aria-hidden="true"></span><span class="sc-tx"><span>当サロンの美容機器を使って、美容液を導入しているところです。</span></span></button><figcaption>ほぐしてから、やさしく導入</figcaption></figure></div></div><div class="sc-nav"></div></div>
+<div class="sc"><div class="sc-win"><div class="sc-row"><figure class="sc-it"><div class="sc-ph"><img src="img/s_hand.jpg" alt="ハンドマッサージ" style="object-position:50% 50%"></div><figcaption>ハンドマッサージ<span class="sc-d">はじめに手でやさしく、お肌をやわらかくほぐします。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/s_device.jpg" alt="美容機器" style="object-position:50% 50%"></div><figcaption>針を使わない美容液導入マシン<span class="sc-d">高濃度の美容液を、角質層の奥まで届けます。</span></figcaption></figure><figure class="sc-it"><div class="sc-ph"><img src="img/c_treat.jpg" alt="実際の施術の様子" style="object-position:50% 68%"></div><figcaption>ほぐしてから、やさしく導入<span class="sc-d">当サロンの美容機器を使って、美容液を導入しているところです。</span></figcaption></figure></div></div><div class="sc-nav"></div></div>
 <style>
 .str .sc{margin-top:56px;font-family:'Shippori Mincho',serif;color:#4a3224}
 .str .sc .sc-hint{margin:0 0 14px;font-size:14px;color:#8a6c45}
@@ -272,6 +272,7 @@ b.querySelectorAll('.sp-a').forEach(function(x){o.observe(x)});})();
 .str .sc-plus::after{transform:rotate(90deg)}
 .str .sc .open .sc-tx{opacity:1}.str .sc .open .sc-plus{transform:rotate(45deg)}
 .str .sc figcaption{margin-top:12px;font-size:17px;font-weight:600;color:#4a3224}
+.str .sc .sc-ph{overflow:hidden;border-radius:6px}.str .sc .sc-ph img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover}.str .sc .sc-d{display:block;margin-top:6px;font-size:15px;font-weight:400;line-height:1.9;color:#4a3f39}
 .str .sc figcaption small{display:block;font-size:11px;font-weight:400;color:#8a7468;margin-top:2px}
 .str .sc-nav{display:flex;justify-content:center;gap:10px;margin-top:20px}
 .str .sc-nav button{width:12px;height:12px;border-radius:50%;background:#d9c8a6}
@@ -282,11 +283,9 @@ b.querySelectorAll('.sp-a').forEach(function(x){o.observe(x)});})();
 (function(){var c=document.querySelector('.str .sc');if(!c)return;var row=c.querySelector('.sc-row'),its=[].slice.call(c.querySelectorAll('.sc-it')),nav=c.querySelector('.sc-nav'),i=0,seen=false;
 function last(){return its.length-(matchMedia('(max-width:640px)').matches?1:2)}
 function at(){if(i>last())i=last();row.style.transform='translateX(-'+(its[i].offsetLeft-its[0].offsetLeft)+'px)';[].forEach.call(nav.children,function(d,n){d.className=n===i?'on':''})}
-function close(){its.forEach(function(f){f.classList.remove('open');f.firstChild.setAttribute('aria-expanded','false')})}
-function dots(){nav.innerHTML='';for(var n=0;n<=last();n++){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label',(n+1)+'枚目');d.onclick=(function(n){return function(){close();i=n;at()}})(n);nav.appendChild(d)}at()}
-its.forEach(function(f){f.firstChild.onclick=function(){var o=!f.classList.contains('open');close();if(o){f.classList.add('open');this.setAttribute('aria-expanded','true')}}});
+function dots(){nav.innerHTML='';for(var n=0;n<=last();n++){var d=document.createElement('button');d.type='button';d.setAttribute('aria-label',(n+1)+'枚目');d.onclick=(function(n){return function(){i=n;at()}})(n);nav.appendChild(d)}at()}
 if(window.IntersectionObserver)new IntersectionObserver(function(e){seen=e[0].isIntersecting},{threshold:.4}).observe(c);
-setInterval(function(){if(!seen||c.querySelector('.open'))return;i=i<last()?i+1:0;at()},4000);
+setInterval(function(){if(!seen)return;i=i<last()?i+1:0;at()},4000);
 addEventListener('resize',dots);dots();})();
 </script>
 </div></section>
