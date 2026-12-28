@@ -161,14 +161,14 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 <p class="abx-p">忙しい日常から少しだけ離れて、<br>ただ自分を慈しむための心地よいひとときを。</p>
 <a class="abx-btn" href="access.html#staff">サロンの想いを見る<span>→</span></a></div></section>
 <style>
-.abx{display:grid;grid-template-columns:144px minmax(0,522px) minmax(40px,106px) minmax(0,520px) 1fr;align-items:center;min-height:max(100vh,760px);padding:80px 0;box-sizing:border-box;background:#faf8f4;color:#2b2623;overflow:hidden;font-family:"Shippori Mincho",serif;position:relative}
+.abx{display:grid;grid-template-columns:144px minmax(24px,1fr) minmax(0,480px) minmax(40px,76px) fit-content(520px) minmax(24px,1fr);align-items:center;min-height:max(100vh,760px);padding:80px 0;box-sizing:border-box;background:#faf8f4;color:#2b2623;overflow:hidden;font-family:"Shippori Mincho",serif;position:relative}
 .abx p,.abx h2{margin:0;max-width:none;text-align:left;color:inherit}
 .abx-side{position:absolute;left:0;top:0;bottom:0;width:144px;display:flex;flex-direction:column;align-items:center}
 .abx-side i{flex:1;width:1px;background:#d3bd9d}
 .abx .abx-side p{writing-mode:vertical-rl;text-align:start}
 .abx .abx-t{font-size:28px;letter-spacing:.22em;padding:30px 0 22px}
 .abx .abx-e{font-family:"Cormorant Garamond",serif;font-size:15px;letter-spacing:.04em;padding-bottom:28px}
-.abx-photo{grid-column:2;position:relative;margin-left:18px;width:calc(100% - 18px);aspect-ratio:931/1129}
+.abx-photo{grid-column:3;position:relative;margin-left:18px;width:calc(100% - 18px);aspect-ratio:931/1129}
 .abx-photo img{position:relative;z-index:2;display:block;width:100%;height:100%;object-fit:cover;margin:0;border:0;box-shadow:none}
 .abx-sheet{position:absolute;inset:-6px -8px;background:#ece7de;transform:rotate(-5.4deg)}
 .abx-frame{position:absolute;inset:-9px;border:1px solid #c9ae88;z-index:1}
@@ -177,7 +177,7 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 .abx-frame b:nth-child(2){right:-1px;top:-1px;border-width:0 0 1px 1px;border-radius:0 0 0 100%}
 .abx-frame b:nth-child(3){left:-1px;bottom:-1px;border-width:1px 1px 0 0;border-radius:0 100% 0 0}
 .abx-frame b:nth-child(4){right:-1px;bottom:-1px;border-width:1px 0 0 1px;border-radius:100% 0 0 0}
-.abx-txt{grid-column:4;padding-right:24px}
+.abx-txt{grid-column:5}
 .abx .abx-label{font-family:"Cormorant Garamond",serif;font-size:16px;font-weight:600;letter-spacing:.02em}.abx-label span{margin:0 14px}
 .abx .abx-orn,.abx .abx-div{display:flex;align-items:center;gap:8px;color:#c4a57c;line-height:1}
 .abx-orn i,.abx-div i{height:1px;background:#d3bd9d}
@@ -186,7 +186,7 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 .abx .abx-div{width:248px;margin:34px 0 34px;font-size:15px}.abx-div i{flex:1}
 .abx .abx-p{font-family:"Zen Kaku Gothic New",sans-serif;font-size:14px;line-height:2.0;letter-spacing:.01em}.abx .abx-p+.abx-p{margin-top:28px}
 .abx a.abx-btn{display:inline-flex;align-items:center;gap:22px;margin-top:40px;padding:14px 32px;border:1px solid #c4a57c;border-radius:5px;color:inherit;text-decoration:none;font-size:14px;letter-spacing:.06em;background:transparent}
-@media(max-width:1100px) and (min-width:761px){.abx{grid-template-columns:96px minmax(0,1fr) 40px minmax(0,1.1fr) 0}.abx-side{width:96px}.abx h2{font-size:28px}.abx .abx-p br{display:none}}
+@media(max-width:1100px) and (min-width:761px){.abx{grid-template-columns:96px 0 minmax(0,1fr) 40px minmax(0,1.1fr) 24px}.abx-side{width:96px}.abx h2{font-size:28px}.abx .abx-p br{display:none}}
 @media(max-width:760px){.abx{display:block;min-height:0;padding:64px 26px 72px}.abx-side{display:none}.abx-photo{margin:0 auto;width:100%;max-width:440px}.abx-txt{padding:48px 0 0}.abx h2{font-size:25px}.abx .abx-p br{display:none}.abx .abx-p{font-size:14px}}
 </style>
 <section class="hsp" id="hospitality">
