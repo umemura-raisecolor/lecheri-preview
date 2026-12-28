@@ -152,6 +152,53 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 <aside class="rail"><nav><span><a >サロンについて</a></span><span><a >施術と料金</a></span><span><a >お問い合わせ</a></span></nav>
 <div class="acts"><a ><img class="ic" src="img/ic_pin.png" alt=""><span>マップ</span></a><a ><img class="ic" src="img/ic_cal.png" alt=""><span>ご予約</span></a><a ><img class="ic" src="img/ic_line.png" alt=""><span>LINE</span></a><a ><img class="ic" src="img/ic_insta.png" alt=""><span>Instagram</span></a></div></aside>
 </div>
+<style>
+.abx{display:grid;grid-template-columns:144px minmax(24px,1fr) minmax(0,480px) minmax(40px,76px) fit-content(550px) minmax(24px,1fr);align-items:center;min-height:max(100vh,760px);padding:80px 0;box-sizing:border-box;background:#faf8f4;color:#2b2623;overflow:hidden;font-family:"Shippori Mincho",serif;position:relative}
+.abx p,.abx h2{margin:0;max-width:none;text-align:left;color:inherit}
+.abx-side{position:absolute;left:0;top:0;bottom:0;width:144px;display:flex;flex-direction:column;align-items:center}
+.abx-side i{flex:1;width:1px;background:#d3bd9d}
+.abx .abx-side p{writing-mode:vertical-rl;text-align:start}
+.abx .abx-t{font-size:28px;letter-spacing:.22em;padding:30px 0 22px}
+.abx .abx-e{font-family:"Cormorant Garamond",serif;font-size:15px;letter-spacing:.04em;padding-bottom:28px}
+.abx-photo{grid-column:3;position:relative;margin-left:18px;width:calc(100% - 18px);aspect-ratio:931/1129}
+.abx-photo img{position:relative;z-index:2;display:block;width:100%;height:100%;object-fit:cover;margin:0;border:0;box-shadow:none}
+.abx-sheet{position:absolute;inset:-6px -8px;background:#ece7de;transform:rotate(-5.4deg)}
+.abx-frame{position:absolute;inset:-9px;border:1px solid #c9ae88;z-index:1}
+.abx-frame b{position:absolute;width:19px;height:19px;background:#faf8f4;border:0 solid #c9ae88}
+.abx-frame b:nth-child(1){left:-1px;top:-1px;border-width:0 1px 1px 0;border-radius:0 0 100% 0}
+.abx-frame b:nth-child(2){right:-1px;top:-1px;border-width:0 0 1px 1px;border-radius:0 0 0 100%}
+.abx-frame b:nth-child(3){left:-1px;bottom:-1px;border-width:1px 1px 0 0;border-radius:0 100% 0 0}
+.abx-frame b:nth-child(4){right:-1px;bottom:-1px;border-width:1px 0 0 1px;border-radius:100% 0 0 0}
+.abx-txt{grid-column:5}
+.abx .abx-label{font-family:"Cormorant Garamond",serif;font-size:16px;font-weight:600;letter-spacing:.02em}.abx-label span{margin:0 14px}
+.abx .abx-orn,.abx .abx-div{display:flex;align-items:center;gap:8px;color:#c4a57c;line-height:1}
+.abx-orn i,.abx-div i{height:1px;background:#d3bd9d}
+.abx .abx-orn{width:174px;margin:10px 0 36px;font-size:13px}.abx-orn i{flex:1}
+.abx h2{font-size:39px;font-weight:500;line-height:1.65;letter-spacing:.04em}.abx h2 span{display:block}
+.abx .abx-div{width:248px;margin:34px 0 34px;font-size:15px}.abx-div i{flex:1}
+.abx .abx-p{font-family:"Zen Kaku Gothic New",sans-serif;font-size:14px;line-height:2.0;letter-spacing:.01em}.abx .abx-p+.abx-p{margin-top:28px}
+.abx a.abx-btn{display:inline-flex;align-items:center;gap:22px;margin-top:40px;padding:14px 32px;border:1px solid #c4a57c;border-radius:5px;color:inherit;text-decoration:none;font-size:14px;letter-spacing:.06em;background:transparent}
+@media(max-width:1100px) and (min-width:761px){.abx{grid-template-columns:96px 0 minmax(0,1fr) 40px minmax(0,1.1fr) 24px}.abx-side{width:96px}.abx h2{font-size:28px}.abx .abx-p br{display:none}}
+@media(max-width:760px){.abx{display:block;min-height:0;padding:64px 26px 72px}.abx-side{display:none}.abx-photo{margin:0 auto;width:100%;max-width:440px}.abx-txt{padding:48px 0 0}.abx h2{font-size:25px}.abx .abx-p br{display:none}.abx .abx-p{font-size:14px}}
+</style>
+
+<style>
+.hsp{display:grid;grid-template-columns:11fr minmax(0,36fr) 7fr minmax(0,38fr) 8fr;align-items:center;min-height:max(100vh,760px);padding:80px 0;box-sizing:border-box;background:#faf8f4;color:#2e2723;position:relative;overflow:hidden}
+.hsp p,.hsp h2{margin:0;max-width:none;text-align:left;color:inherit}
+.hsp-txt{grid-column:2}
+.hsp .abx-photo{grid-column:4;margin:0;width:100%}
+.hsp .abx-sheet{transform:rotate(-4.6deg)}
+.hsp .abx-label{font-family:"Cormorant Garamond",serif;font-size:16px;font-weight:600;letter-spacing:.02em;white-space:nowrap}
+.hsp .abx-orn,.hsp .abx-div{display:flex;align-items:center;gap:8px;color:#c4a57c;line-height:1}
+.hsp .abx-orn{width:260px;margin:12px 0 38px;font-size:13px}
+.hsp .abx-div{width:248px;margin:34px 0;font-size:15px}
+.hsp h2{font-size:clamp(24px,2.3vw,38px);font-weight:500;line-height:1.75;letter-spacing:.04em}.hsp h2 span{display:block;white-space:nowrap}
+.hsp .abx-p{font-family:"Zen Kaku Gothic New",sans-serif;font-size:15px;line-height:2.0}.hsp .abx-p+.abx-p{margin-top:24px}
+.hsp .hsp-sign{display:flex;align-items:center;flex-wrap:wrap;gap:4px 14px;margin-top:48px;font-family:"Cormorant Garamond",serif;font-size:15px}
+.hsp-sign i{width:22px;height:1px;background:#c4a57c}
+@media(max-width:1100px) and (min-width:761px){.hsp{grid-template-columns:5fr minmax(0,43fr) 5fr minmax(0,42fr) 5fr}.hsp h2{font-size:25px}.hsp .abx-p br{display:none}}
+@media(max-width:760px){.hsp{display:block;min-height:0;padding:64px 26px 72px}.hsp .abx-photo{margin:48px auto 0;max-width:440px}.hsp h2{font-size:25px}.hsp .abx-p br{display:none}}
+</style>
 
 <style>.str{background:linear-gradient(135deg,#fbf9f4,#f4efe4 55%,#faf7f1);padding:104px 24px;text-align:center;font-family:'Shippori Mincho',serif;color:#2f2621}.str-in{max-width:880px;margin:0 auto}
 .str .lb{font-family:'Cormorant Garamond',serif;color:#a1825a;font-size:17px;letter-spacing:.06em;margin:0 0 16px}
@@ -189,5 +236,23 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 .ft .up{position:absolute;right:36px;top:36px;width:72px;height:72px;border-radius:50%;background:#fff;color:#2a1f19;display:flex;align-items:center;justify-content:center}
 .ft .up svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.5}
 .ft .btm{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:14px}.ft .pls{display:flex;flex-wrap:wrap;gap:10px 30px}.ft .pl{font-size:15px;letter-spacing:.06em;color:#e4dad3}
-@media(max-width:760px){body{padding-bottom:0!important}.ft .in{padding:96px 26px 120px}.ft .big{gap:16px}.ft ul{justify-content:flex-start}.ft .up{right:20px;top:20px;width:52px;height:52px}}
-</style></body></html>
+@media(max-width:760px){body{padding-bottom:0!important}.ft .in{padding:56px 26px 120px}.ft .big{gap:16px}.ft ul{justify-content:flex-start}.ft .up{right:20px;top:20px;width:52px;height:52px}}
+</style>
+<style>.ftx{box-sizing:border-box;background:#faf7f1;color:#4a3528;font-family:"Shippori Mincho",serif;text-align:left;border-top:6px double #d8c39a;padding:64px 40px 56px}
+.ftx a{color:inherit;text-decoration:none}.ftx p{margin:0;max-width:none;text-align:left}
+.ftx-in{display:flex;justify-content:space-between;align-items:flex-start;gap:48px;max-width:1040px;margin:0 auto}
+.ftx-brand{display:flex;align-items:center;gap:24px}.ftx-brand img{width:200px;margin:0}.ftx-brand p{font-size:19px;line-height:1.7}
+.ftx address{font-style:normal;font-size:17px;line-height:2;margin:24px 0 24px}.ftx address span{display:inline-block}.ftx address i{font-style:normal;color:#c9ad76;margin:0 8px}
+.ftx-map{display:inline-flex;align-items:center;gap:10px;padding:12px 24px;border:1px solid #c9ad76;border-radius:6px;background:#fffdf8;font-size:17px}.ftx-map img{width:20px;height:20px}
+.ftx-r{display:flex;flex-direction:column;align-items:flex-end}.ftx-r nav{display:grid;grid-template-columns:auto auto;gap:14px 40px;font-size:18px}
+.ftx-ic{display:flex;gap:32px;margin:28px 12px 26px 0}.ftx-ic img{width:32px;height:32px;margin:0}
+.ftx-btm{border-top:1px solid #dccba8;padding-top:22px;min-width:440px;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
+.ftx-btm p{font-size:15px}.ftx-btm i{display:inline-block;width:1px;height:16px;background:#c9ad76;margin:0 18px;vertical-align:middle}.ftx-btm .cp{font-size:14px}
+@media(max-width:1000px){.ftx-in{flex-direction:column;gap:40px}.ftx-r{align-items:flex-start;width:100%}.ftx-btm{min-width:0;width:100%;align-items:flex-start}}
+@media(max-width:760px){body{padding-bottom:0!important}.ftx{padding:56px 24px 116px}.ftx-brand{flex-direction:column;align-items:flex-start;gap:12px}.ftx address{font-size:16px}.ftx-r nav{gap:14px 32px;font-size:17px}.ftx-ic{margin-left:0}.ftx-btm i{margin:0 10px}.ftx-btm p{font-size:14px}}
+.ftx{background:linear-gradient(rgba(62,42,30,.82),rgba(62,42,30,.82)),url(img/footer_room.jpg) center/cover no-repeat;color:#fbf5ea;border-top-color:#c9ad76}
+.ftx-brand{flex-direction:column;align-items:flex-start;gap:16px}.ftx-brand img{width:360px;max-width:100%}
+@media(max-width:600px){.ftx-brand img{width:290px}}
+.ftx-map{background:rgba(255,253,248,.08)}.ftx-map img,.ftx-ic img{filter:brightness(0) invert(1)}
+.ftx-btm{border-top-color:rgba(216,195,154,.55)}
+@media(max-width:600px){.ftx address i{display:block;height:0;overflow:hidden;margin:0}}</style><style>.fly,.tint{clip-path:none!important}.tint{padding-top:100px!important}</style><style>@media(max-width:860px){.wrap .brand{animation:none!important;opacity:1!important;filter:none!important;transform:none!important}.wrap .brand h1{font-size:14px;font-weight:600}}</style></body></html>
