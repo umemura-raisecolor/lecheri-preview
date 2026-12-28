@@ -194,10 +194,10 @@ td,th{padding-left:5px;padding-right:5px}td{font-size:13px}td small{font-size:11
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var $=function(s){return [].slice.call(document.querySelectorAll(s))};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('an-on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px',threshold:0});
-var out='.rail,header,footer,.wrap,.sc,.faq,.ba';
+var out='.rail,header,footer,.wrap,.sc,.faq,.ba,.eq';
 /* headings: one character at a time */
 $('h2,.svc .catch,.ac-ttl').forEach(function(h){
-  if(h.closest('.rail,.wrap,.ba'))return;
+  if(h.closest('.rail,.wrap,.ba,.eq'))return;
   var n=0,w=document.createTreeWalker(h,NodeFilter.SHOW_TEXT),t=[],x;
   while((x=w.nextNode()))t.push(x);
   t.forEach(function(x){
