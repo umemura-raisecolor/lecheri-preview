@@ -723,7 +723,7 @@ $('h2,.svc .catch,.ac-ttl').forEach(function(h){
   h.classList.add('an-t');io.observe(h)});
 /* photos: open from the side, then drift while scrolling */
 var par=[];
-$('.svc figure,.abx-photo,.ow-ph,main figure,.home .show').forEach(function(b,k){
+$('.svc figure,.abx-photo,.ow-ph,main figure').forEach(function(b,k){
   var i=b.querySelector('img');if(!i||b.closest(out))return;
   if(b.querySelectorAll('img').length>1)return;
   b.classList.remove('rv');b.classList.add('an-box');
@@ -733,7 +733,7 @@ $('.svc figure,.abx-photo,.ow-ph,main figure,.home .show').forEach(function(b,k)
 $('.svc .ghost').forEach(function(g){g.classList.add('an-gh');g.parentNode.classList.add('an-wrap');io.observe(g.parentNode)});
 /* items rise one after another */
 var groups={};
-$('.svc .items li,.svc .tag,.svc .desc,.svc .lead2,.str .offr > *,.str .q,.str .sc,main .ba-ph,.home p,.home .cta,.cl li,.ac-dl > *,.cv a,.faq details,.ftx > *,.str p,.abx p,.hsp p').forEach(function(e){
+$('.svc .items li,.svc .tag,.svc .desc,.svc .lead2,.str .offr > *,.str .q,.str .sc,main .ba-ph,.home .show,.home p,.home .cta,.cl li,.ac-dl > *,.cv a,.faq details,.ftx > *,.str p,.abx p,.hsp p').forEach(function(e){
   if(e.closest('.rail,.wrap,.rv .rv,.sc')||e.parentNode.closest('.an-up'))return;
   var p=e.parentNode;p._n=p._n||0;e.style.setProperty('--i',Math.min(p._n++,6));e.classList.add('an-up');io.observe(e)});
 /* drifting photos */
