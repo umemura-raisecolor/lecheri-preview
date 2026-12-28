@@ -413,4 +413,13 @@ function drift(){busy=false;var H=innerHeight;par.forEach(function(i){var r=i.pa
 addEventListener('scroll',function(){if(!busy){busy=true;requestAnimationFrame(drift)}},{passive:true});drift();
 })();
 </script>
-</body></html>
+<style>
+.svc a.all{display:flex;flex-direction:column;align-items:center;gap:8px;position:relative;overflow:hidden;box-sizing:border-box;width:min(440px,calc(100% - 48px));margin:96px auto 0;padding:28px 20px 24px;background:linear-gradient(135deg,#6d4733,#4a2e1f);color:#fff;border:0;text-decoration:none;font-size:21px;letter-spacing:.16em;line-height:1.5;box-shadow:0 0 0 5px #faf8f4,0 0 0 6px #c9a86a,0 18px 36px -12px rgba(74,46,31,.45);transition:translate .4s ease,box-shadow .4s ease}
+.svc a.all::before{content:"";position:absolute;inset:7px;border:1px solid rgba(226,200,142,.75);pointer-events:none;width:auto;height:auto;background:none;transform:none}
+.svc a.all::after{content:"";position:absolute;top:0;bottom:0;left:-60%;right:auto;width:40%;height:auto;border:0;background:linear-gradient(105deg,transparent,rgba(255,240,205,.38),transparent);transform:none;animation:all-shine 3.6s ease-in-out infinite;pointer-events:none}
+.svc a.all small{display:block;margin:0;font:500 14px "Cormorant Garamond",serif;letter-spacing:.3em;color:#e6cf9c}
+.svc a.all:hover{translate:0 -4px;box-shadow:0 0 0 5px #faf8f4,0 0 0 6px #c9a86a,0 26px 42px -12px rgba(74,46,31,.55)}
+@keyframes all-shine{0%,45%{left:-60%}85%,100%{left:125%}}
+@media(max-width:760px){.svc a.all{font-size:18px;margin-top:72px}}
+@media(prefers-reduced-motion:reduce){.svc a.all::after{animation:none}}
+</style></body></html>
