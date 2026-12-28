@@ -379,10 +379,10 @@ addEventListener('resize',dots);dots();})();
 if(!('IntersectionObserver' in window)||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 var $=function(s){return [].slice.call(document.querySelectorAll(s))};
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('an-on');io.unobserve(e.target)}})},{rootMargin:'0px 0px -12% 0px',threshold:0});
-var out='.rail,header,footer,.wrap,.sc,.faq';
+var out='.rail,header,footer,.wrap,.sc,.faq,.ba';
 /* headings: one character at a time */
 $('h2,.svc .catch,.ac-ttl').forEach(function(h){
-  if(h.closest('.rail,.wrap'))return;
+  if(h.closest('.rail,.wrap,.ba'))return;
   var n=0,w=document.createTreeWalker(h,NodeFilter.SHOW_TEXT),t=[],x;
   while((x=w.nextNode()))t.push(x);
   t.forEach(function(x){
@@ -404,7 +404,7 @@ $('.svc figure,.abx-photo,.ow-ph,main figure,.eq-ph').forEach(function(b,k){
 $('.svc .ghost').forEach(function(g){g.classList.add('an-gh');g.parentNode.classList.add('an-wrap');io.observe(g.parentNode)});
 /* items rise one after another */
 var groups={};
-$('.svc .items li,.svc .tag,.svc .desc,.svc .lead2,.str .offr > *,.str .q,.str .sc,main .ba-ph,.home .show,.home p,.home .cta,.cl li,.ac-dl > *,.cv a,.faq details,.ftx > *,.str p,.abx p,.hsp p').forEach(function(e){
+$('.svc .items li,.svc .tag,.svc .desc,.svc .lead2,.str .offr > *,.str .q,.str .sc,.home .show,.home p,.home .cta,.cl li,.ac-dl > *,.cv a,.faq details,.ftx > *,.str p,.abx p,.hsp p').forEach(function(e){
   if(e.closest('.rail,.wrap,.rv .rv,.sc')||e.parentNode.closest('.an-up'))return;
   var p=e.parentNode;p._n=p._n||0;e.style.setProperty('--i',Math.min(p._n++,6));e.classList.add('an-up');io.observe(e)});
 /* drifting photos */
