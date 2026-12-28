@@ -418,7 +418,7 @@ w.classList.add('on');
 function at(){u.style.transform='translateX('+(-(u.children[i].offsetLeft-u.children[0].offsetLeft))+'px)'}
 addEventListener('resize',at);
 setInterval(function(){
- if(i<(matchMedia("(max-width:640px)").matches?n-2:n-1)){i++;at();return}
+ if(i<(matchMedia("(max-width:640px)").matches?n-2:n-3)){i++;at();return}
  u.style.opacity=0;
  setTimeout(function(){u.style.transition='none';i=0;at();u.offsetWidth;u.style.transition='';u.style.opacity=1},550);
 },3000);})();
