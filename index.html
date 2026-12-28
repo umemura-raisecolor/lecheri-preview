@@ -37,8 +37,9 @@ nav{display:none}
 .photo img.s1{object-position:50% 39%}@media(max-width:760px){.photo img.s1{object-position:50% 36%}}.wrap .photo{position:relative;overflow:hidden;background:#f6efe6}
 .wrap .photo img.s1.on{transform-origin:50% 50%;transition:none;animation:fvfocus 2.8s cubic-bezier(.2,.6,.2,1) both}
 .wrap .photo::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(105deg,transparent 38%,rgba(255,226,178,.55) 50%,transparent 62%) 100% 0/300% 100% no-repeat;mix-blend-mode:soft-light;animation:fvlight 9s ease-in-out 1.2s infinite both}
-.wrap .lead{animation:none}.wrap .lead .ln{display:block;animation:fvline 1.6s ease-out both;animation-delay:calc(1.4s + var(--i)*.55s)}
-.wrap .brand{animation:fvline 2s ease-out .4s both}
+.wrap .lead{animation:none}.wrap .lead .ln{display:block;animation:fvline 1.4s ease-out .5s both,fvout 1.1s ease-in-out 2.9s forwards,fvline 1.8s ease-out forwards;animation-delay:.5s,2.9s,calc(4.8s + var(--i)*.55s)}
+.wrap .brand{animation:fvline 1.4s ease-out .5s both,fvout 1.1s ease-in-out 2.9s forwards,fvline 1.8s ease-out 4.2s forwards}
+@keyframes fvout{from{opacity:1;filter:blur(0)}to{opacity:0;filter:blur(6px)}}
 @keyframes fvfocus{from{opacity:0;filter:blur(18px) brightness(1.35);transform:scale(.9)}35%{opacity:1}to{opacity:1;filter:blur(0) brightness(1);transform:scale(1)}}
 @keyframes fvlight{0%{background-position:100% 0}45%,100%{background-position:0 0}}
 @keyframes fvline{from{opacity:0;filter:blur(6px);transform:translateY(10px)}to{opacity:1;filter:blur(0);transform:none}}
