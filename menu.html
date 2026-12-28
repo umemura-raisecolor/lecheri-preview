@@ -406,10 +406,10 @@
 <li class="w-[calc(50%-8px)] sm:w-[calc(33.333%-16px)]"><img src="img/p_uv.jpg" alt="CCCプロテクト" class="w-full"><p class="mt-4 text-sm sm:text-base tracking-[0.15em]">CCCプロテクト</p><p class="mt-1.5 text-sm tracking-[0.1em] text-textSub" style="font-family:'Hiragino Kaku Gothic ProN',Meiryo,sans-serif">8,580円</p></li>
 </ul></div>
 <style>
-#coswrap.on{max-width:724px;margin:0 auto;overflow:hidden}
+#coswrap.on{max-width:1048px;margin:0 auto;overflow:hidden}
 #coswrap.on #cos{--g:24px;flex-wrap:nowrap;justify-content:flex-start;gap:var(--g);transition:transform .9s cubic-bezier(.4,0,.2,1),opacity .5s}
-#coswrap.on #cos>li{flex:0 0 calc((100% - var(--g))/2);width:auto}
-@media(max-width:640px){#coswrap.on #cos{--g:14px}}
+#coswrap.on #cos>li{flex:0 0 calc((100% - 2*var(--g))/3);width:auto}
+@media(max-width:640px){#coswrap.on #cos{--g:14px}#coswrap.on #cos>li{flex-basis:calc((100% - var(--g))/2)}}
 </style>
 <script type="text/javascript">
 (function(){var w=document.getElementById('coswrap'),u=document.getElementById('cos'),n=u.children.length,i=0;
@@ -418,7 +418,7 @@ w.classList.add('on');
 function at(){u.style.transform='translateX('+(-(u.children[i].offsetLeft-u.children[0].offsetLeft))+'px)'}
 addEventListener('resize',at);
 setInterval(function(){
- if(i<n-2){i++;at();return}
+ if(i<(matchMedia("(max-width:640px)").matches?n-2:n-1)){i++;at();return}
  u.style.opacity=0;
  setTimeout(function(){u.style.transition='none';i=0;at();u.offsetWidth;u.style.transition='';u.style.opacity=1},550);
 },3000);})();
