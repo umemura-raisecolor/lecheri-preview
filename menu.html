@@ -488,7 +488,7 @@
 .cl-n{font-size:14px;text-align:right;margin:0}@media(max-width:640px){.cl-cols{columns:1}.cl dt{font-size:16px}}</style>
 <style>
 #coswrap.on{max-width:1048px;margin:0 auto;overflow:hidden}
-#coswrap.on #cos{--g:24px;flex-wrap:nowrap;justify-content:flex-start;gap:var(--g);transition:transform .9s cubic-bezier(.4,0,.2,1),opacity .5s}
+#coswrap.on #cos{--g:24px;flex-wrap:nowrap;justify-content:flex-start;gap:var(--g);transition:transform .7s cubic-bezier(.4,0,.2,1)}
 #coswrap.on #cos>li{flex:0 0 calc((100% - 2*var(--g))/3);width:auto}
 @media(max-width:640px){#coswrap.on #cos{--g:14px}#coswrap.on #cos>li{flex-basis:calc((100% - var(--g))/2)}}
 </style>
@@ -498,10 +498,12 @@ if(n<3||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
 w.classList.add('on');
 function at(){u.style.transform='translateX('+(-(u.children[i].offsetLeft-u.children[0].offsetLeft))+'px)'}
 addEventListener('resize',at);
+[].slice.call(u.children).forEach(function(li){var c=li.cloneNode(true);c.setAttribute('aria-hidden','true');u.appendChild(c)});
+u.style.opacity=1;
 setInterval(function(){
- if(i<(matchMedia("(max-width:640px)").matches?n-2:n-3)){i++;at();return}
- u.style.opacity=0;
- setTimeout(function(){u.style.transition='none';i=0;at();u.offsetWidth;u.style.transition='';u.style.opacity=1},550);
+ if(document.hidden)return;
+ if(i>=n){u.style.transition='none';i=0;at();u.offsetWidth;u.style.transition=''}
+ i++;at();
 },3000);})();
 </script></section>
 <section class="fly" id="rdna"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@500;600&family=Great+Vibes&display=swap"><div class="fly-in">
